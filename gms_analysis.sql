@@ -154,7 +154,7 @@ FROM (
 GROUP BY 1,2
 ORDER BY 3 DESC;
 
--- Website Retention (original version)
+-- Website Retention (Initial version)
 -- NOTE: groups by the newVisits flag, which double-counts visitors who appear
 -- as both new and returning (82,078 vs 70,037 actual visitors). See corrected query below.
 
